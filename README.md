@@ -1,1 +1,2 @@
-# Power-BI-Assignment-2-_-DAX-and-Data-Visualization
+# Power BI Assignment 2 - DAX and Data Visualization
+This file is a Power BI project focused on DAX (Data Analysis Expressions) and data visualization techniques. It includes data modeling, calculated measures and interactive dashboards created to analyze and present insights effectively. The project demonstrates the use of DAX formulas for calculations and highlights key trends through visual elements such as charts, graphs and reports, helping users interpret data in a clear and meaningful way.
